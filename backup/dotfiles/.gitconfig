@@ -1,0 +1,10 @@
+[user]
+	email = rizqymubarok99@gmail.com
+	name = Mubarok982
+[safe]
+	directory = /opt/lampp/htdocs/bimbingan_skripsi1
+	directory = /opt/lampp/htdocs/bimbingan_skripsi1
+[credential]
+	helper = store
+[core]
+	excludesfile = /home/mubarok/.gitignore_global

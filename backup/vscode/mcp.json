@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "datacloud_composer_remote": {
+      "command": "node",
+      "args": [
+        "/home/mubarok/.vscode/google_data_cloud_tools/mcp_proxy.js",
+        "https://composer.${REGION}.rep.googleapis.com/mcp"
+      ],
+      "env": {
+        "X_GOOG_PROXY_HEADERS": "{\"User-Agent\":\"datacloud.vscode\"}"
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+    "tabnine.experimentalAutoImports": true,
+    "workbench.iconTheme": "material-icon-theme",
+    "git.suggestSmartCommit": false,
+    "files.autoSave": "afterDelay",
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": true,
+        "markdown": false,
+        "scminput": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "explorer.confirmDelete": false,
+    "geminicodeassist.project": "infinite-song-b1vqp",
+    "cloudcode.project": "valued-lyceum-466906-v4",
+    "workbench.colorTheme": "Visual Studio Dark",
+    "terminal.integrated.profiles.linux": {
+        "bash": {
+            "path": "bash",
+            "icon": "terminal-bash"
+        },
+        "zsh": {
+            "path": "zsh"
+        },
+        "fish": {
+            "path": "fish"
+        },
+        "tmux": {
+            "path": "tmux",
+            "icon": "terminal-tmux"
+        },
+        "pwsh": {
+            "path": "pwsh",
+            "icon": "terminal-powershell"
+        },
+        "bash (2)": {
+            "path": "/usr/bin/bash"
+        }
+    },
+    "terminal.integrated.defaultProfile.linux": "bash (2)",
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "editor.linkedEditing": true,
+    "php.validate.executablePath": "",
+    "google.cloud.project": "valued-lyceum-466906-v4",
+    "jupyter.runStartupCommands": [
+        "import bigframes",
+        "%load_ext bigframes",
+        "bigframes.options.bigquery.project = \"valued-lyceum-466906-v4\"",
+        "bigframes.options.bigquery.application_name = \"datacloud.visual studio code\""
+    ],
+    "git.confirmSync": false,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.docx": "default"
+    },
+    "chat.viewSessions.orientation": "stacked"
+}
